@@ -62,7 +62,7 @@ export const products = [
     slug: "kgl-series",
     category: "Kigali-focused realistic gaming platform",
     tagline: "Kigali, playable.",
-    logo: "/products/kgl-logo.png",
+    logo: "/products/kgl-series-logo.png",
     productUrl: "https://kgl-series.vercel.app",
     fontFamily: "var(--font-technor)",
     themeColor: "#84DC3D",
